@@ -1,0 +1,137 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Home.master.cs" Inherits="MyProject.pages.Home" ClientIDMode="Static" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <link href="../css/Home.css" rel="stylesheet" />
+    <link href="../css/homeMenu.css" rel="stylesheet" />
+    <title>Home</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+<ul>
+        <li>
+            <a href="Home.aspx">Home</a>
+        </li>
+
+        <li class="dropDown">
+            <a href="Login.aspx">Login</a>
+            <div class="dropDownContent">
+                <a href="Login.aspx">Login</a>
+                <a href="Register.aspx">Register</a>
+                <a href="Recover%20password.aspx">Recover password</a>
+                <a runat="server" id="bar7" href="Stats.aspx">Stats</a>
+                <a runat="server" id="bar8" href="usersTable.aspx">Users table</a>
+                <button id="logoutbutton" runat="server" onserverclick="logoutbutton_ServerClick">log out</button>
+                <button id="editbutton" runat="server" onserverclick="Edit">edit</button>
+            </div>
+        </li>
+
+        <li>
+            <a href="אני%20מספר%20ארבע.aspx">אני מספר ארבע</a>
+        </li>
+
+        <li>
+            <a href="המדריך%20לרצח%20ילדות%20טובות.aspx">המדריך לרצח ילדות טובות</a>
+        </li>
+
+        <li>
+            <a href="שניהם%20מתים%20בסוף.aspx">שניהם מתים בסוף</a>
+        </li>
+
+        <li>
+            <a href="תיכון%20לילה.aspx">תיכון לילה</a>
+        </li>
+
+        <li runat="server" id="bar5" class="dropDown">
+            <a href="המועמדת.aspx">המועמדת</a>
+            <div class="dropDownContent">
+                <a href="המועמדת.aspx">המועמדת</a>
+                <a href="העילית.aspx">העילית</a>
+                <a href="האחת.aspx">האחת</a>
+            </div>
+        </li>
+
+        <li runat="server" id="bar6" class="dropDown">
+            <a href="מפוצלים.aspx">מפוצלים</a>
+            <div class="dropDownContent">
+                <a href="מפוצלים.aspx">מפוצלים</a>
+                <a href="מורדים.aspx">מורדים</a>
+                <a href="נאמנים.aspx">נאמנים</a>
+            </div>
+        </li>
+            <li><%="Welcome " + Session["userName" ]%></li>
+    </ul>
+
+    <h1>AMIT'S LIBRARY</h1>
+    <div id="flex">
+        <div id="logo">
+            <img src="../img/logo.jpg" />
+        </div>
+        <div id="p" style="margin-left:1%">
+            <p><b>?רוצים להתחיל לקרוא? לא יודעים מאיפה להתחיל</b> </p>
+            <p><b>!מוזמנים להנות מהמלצות למגוון רחב של ספרים מז'אנרים שונים</b></p>
+            <p>.לקבלת מידע נוסף על הספרים יש ללחוץ על תמונת הכריכה שלהם</p>
+        </div>
+    </div>
+
+    <br />
+    <br />
+    <div id="cover">
+        <a href="המדריך לרצח ילדות טובות.aspx" style="margin-left:3%">
+            <img src="../img/המדריך לרצח ילדות טובות.jpg" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="שניהם מתים בסוף.aspx">
+            <img src="../img/שניהם מתים בסוף.jpg" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="תיכון לילה.aspx">
+            <img src="../img/תיכון לילה.jpg" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="אני מספר ארבע.aspx">
+            <img src="../img/אני מספר ארבע.jpg" />
+        </a>
+        <br />
+        <br />
+        <br />
+        <a href="מפוצלים.aspx">
+            <img src="../img/מפוצלים1.jpg" style="margin-left:3%" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="מורדים.aspx">
+            <img src="../img/מפוצלים2.jpg" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="נאמנים.aspx">
+            <img src="../img/מפוצלים3.jpg" />
+        </a>
+        <br />
+        <br />
+        <br />
+        <a href="המועמדת.aspx" style="margin-left:3%">
+            <img src="../img/המועמדת1.jpg" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="העילית.aspx"">
+            <img src="../img/המועמדת2.jpg" />
+        </a>
+        &nbsp; &nbsp;
+        <a href="האחת.aspx">
+            <img src="../img/המועמדת3.jpg" />
+        </a>
+        <br />
+        <br />
+        <br />
+    </div>
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

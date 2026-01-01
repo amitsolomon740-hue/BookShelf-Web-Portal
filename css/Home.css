@@ -1,0 +1,44 @@
+﻿body {
+/*תמונת רקע*/
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover,100%;
+    background-image: url('../img/רקע ראשי.png');
+}
+h1 {
+/*כותרת ראשית*/
+    font-family: Lucida Handwriting, cursive;
+    text-align: center;
+    color: black;
+}
+#flex {
+/*מרכז*/
+    display: flex;
+    justify-content: left;
+    margin-left: 3%
+}
+#p {
+/*כיתוב*/
+    border: solid 3px black;
+    font-size: 22px;
+    text-align: center;
+    font-style: italic;
+    width: 37.5%;
+    height: 8%;
+}
+/*עיצוב הלוגו*/
+#logo img {
+    border: 0 solid transparent;
+    border-radius: 60%;
+    width: 180px;
+    height: 180px;
+}
+/*עיצוב תמונות הכריכה של הספרים*/
+#cover img {
+    height: 250px;
+    width: 165px;
+    border: 4px solid black;
+    margin-right:2%;
+}
+
+

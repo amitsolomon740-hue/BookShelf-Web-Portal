@@ -1,0 +1,75 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Books.master.cs" Inherits="MyProject.pages.Books" ClientIDMode="Static" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="../css/books.css" rel="stylesheet" />
+    <link href="../css/booksMenu.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <ul>
+        <li>
+            <a href="Home.aspx">Home</a>
+        </li>
+
+        <li class="dropDown">
+            <a href="Login.aspx">Login</a>
+            <div class="dropDownContent">
+                <a href="Login.aspx">Login</a>
+                <a href="Register.aspx">Register</a>
+                <a href="Recover%20password.aspx">Recover password</a>
+                <a runat="server" id="bar3" href="Stats.aspx">Stats</a>
+                <a runat="server" id="bar4" href="usersTable.aspx">Users table</a>
+                <button id="logoutbutton" runat="server" onserverclick="logoutbutton_ServerClick">log out</button>
+                <button id="editbutton" runat="server" onserverclick="Edit">edit</button>
+            </div>
+        </li>
+
+        <li>
+            <a href="אני%20מספר%20ארבע.aspx">אני מספר ארבע</a>
+        </li>
+
+        <li>
+            <a href="המדריך%20לרצח%20ילדות%20טובות.aspx">המדריך לרצח ילדות טובות</a>
+        </li>
+
+        <li>
+            <a href="שניהם%20מתים%20בסוף.aspx">שניהם מתים בסוף</a>
+        </li>
+
+        <li>
+            <a href="תיכון%20לילה.aspx">תיכון לילה</a>
+        </li>
+
+        <li  runat="server" id="bar1" class="dropDown">
+            <a href="המועמדת.aspx">המועמדת</a>
+            <div class="dropDownContent">
+                <a href="המועמדת.aspx">המועמדת</a>
+                <a href="העילית.aspx">העילית</a>
+                <a href="האחת.aspx">האחת</a>
+            </div>
+        </li>
+
+        <li  runat="server" id="bar2" class="dropDown">
+            <a href="מפוצלים.aspx">מפוצלים</a>
+            <div class="dropDownContent">
+                <a href="מפוצלים.aspx">מפוצלים</a>
+                <a href="מורדים.aspx">מורדים</a>
+                <a href="נאמנים.aspx">נאמנים</a>
+            </div>
+        </li>
+                    <li><%="Welcome " + Session["userName" ]%></li>
+    </ul>
+        <div>
+       <div2 name="div2" id="div2" runat="server"></div2>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

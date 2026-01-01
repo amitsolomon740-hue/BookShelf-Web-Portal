@@ -1,0 +1,17 @@
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+bin/
+obj/
+
+packages/
+!packages/repositories.config
+
+App_Data/*.mdf
+App_Data/*.ldf
+
+Log/
+logs/

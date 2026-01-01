@@ -1,0 +1,53 @@
+﻿body {
+}
+
+ul {
+    /*עיצוב התפריט הכללי*/
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid #555;
+    background-color: linen;
+    margin-top: 0%;
+}
+
+li {
+    /*עיצוב עמודה בתפריט*/
+    float: left;
+    border-right: 1px solid #555;
+    width: 12.445%;
+}
+
+    /*עיצוב הקישורים*/
+    li a {
+        display: block;
+        color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+        li a:hover:not(.active) {
+            background-color: #555;
+            color: white;
+        }
+
+        li a.active {
+            background-color: #555;
+            color: white;
+        }
+
+/*תפריט נפתח למטה*/
+.dropDownContent {
+    border: 1px solid #555;
+    display: none;
+    position: absolute;
+    width: 12.3%;
+    z-index: 1;
+    background-color: linen;
+}
+
+.dropDown:hover .dropDownContent {
+    display: block;
+}
